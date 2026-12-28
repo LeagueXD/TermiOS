@@ -20,7 +20,7 @@ void RevealWinner(char player, char computer);
 void rps();
 void edit();
 
-//FORGOT TO INVERT THE ASCII ART SO I USED AI FOR IT USING THESE VOIDS THAT I COPIED FROM CHATGPT, IDC WHAT YALL SAY ABOUT IT HEHEHEHEEHEHEH I GOT MY SHI DONE !!
+//FORGOT TO INVERT THE ASCII ART SO I USED AI FOR IT USING THESE VOIDS THAT I COPIED FROM CHATGPT, IDC WHAT YALL SAY ABOUT IT HEHEHEHEEHEHEH I GOT MY SHIt DONE !!
 void replaceAll(std::string& text,
                 const std::string& from,
                 const std::string& to);
